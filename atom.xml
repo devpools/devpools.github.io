@@ -12,7 +12,28 @@
   <rights>All rights reserved 2026, devpools</rights>
   <subtitle>개발 바보들의 놀이터</subtitle>
   <title>devpools blog</title>
-  <updated>2026-11-27T01:55:02.058Z</updated>
+  <updated>2026-12-02T20:21:40.109Z</updated>
+  <entry>
+    <author>
+      <name>devpools</name>
+      <email>ehrudxo@gmail.com</email>
+    </author>
+    <category term="GitHub-trend" scheme="https://www.devpools.kr/categories/GitHub-trend/"/>
+    <category term="github" scheme="https://www.devpools.kr/tags/github/"/>
+    <category term="trend" scheme="https://www.devpools.kr/tags/trend/"/>
+    <content>
+      <![CDATA[<h1 id="GitHub-Trends-12월-1주"><a href="#GitHub-Trends-12월-1주" class="headerlink" title="GitHub Trends (12월 1주)"></a>GitHub Trends (12월 1주)</h1><p>지난주에 “다음 주에도 이 다섯 개가 남아 있는지 보겠습니다”라고 적었는데, 다섯 개가 아니라 열세 개 전부가 남았습니다. 이번 주 목록은 15개이고, 그중 13개가 지난주 목록 그대로입니다. 새로 들어온 것은 <a href="https://github.com/n8n-io/nod">n8n-io&#x2F;nod</a>와 <a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd&#x2F;obsidian-skills</a> 두 개뿐입니다.</p><p>더 신기한 것은 순서입니다. 새로 들어온 두 개를 빼고 보면 남은 13개의 순서가 지난주와 한 칸도 다르지 않습니다. 그래서 이번 주는 새로 온 두 개를 조금 자세히 보고, 나머지는 숫자가 어떻게 변했는지를 중심으로 정리해 보겠습니다.</p><span id="more"></span><h3 id="4-n8n-io-nod"><a href="#4-n8n-io-nod" class="headerlink" title="4. n8n-io &#x2F; nod"></a><a href="https://github.com/n8n-io/nod">4. n8n-io &#x2F; nod</a></h3><p>2,065개의 스타를 받은 TypeScript 리파지토리입니다. 워크플로 자동화 도구 n8n을 만든 팀이 내놓은 개인 에이전트이고, 한 줄 소개는 “자기 컴퓨터를 가진 오픈소스 개인 에이전트”입니다. 밀린 인보이스를 독촉하고, 통화 준비를 해두고, 무료 체험을 해지하는 일을 실제 웹사이트에서 한다고 합니다.</p><p>“자기 컴퓨터”는 비유가 아닙니다. 내 컴퓨터나 서버 위에 Node 프로세스 하나와 도커 컨테이너 몇 개가 뜨는데, 그 안에 에이전트가 쓰는 리눅스 작업 공간과 Chromium 브라우저가 따로 있습니다. 로그인과 폼 입력이 잔뜩 필요한 일을 그 브라우저로 끝까지 처리하는 구조입니다. 만든 재료 목록에 몇 주 전 트렌딩에 있던 agent-browser가 들어 있는 것도 눈에 띄었습니다.</p><p>README에서 가장 공을 들인 부분은 “물어보고 행동한다”는 쪽인 것 같습니다. 정책은 프롬프트가 아니라 서버에 있고, 서버가 앱 동작과 웹사이트에서 무언가를 바꾸는 단계를 하나하나 내 요청과 규칙에 비춰 확인합니다. 규칙에 없는 일은 내가 “예”라고 할 때까지 기다립니다. 웹이나 메일에서 읽어온 내용은 지시가 아니라 데이터로 표시해서 모델에 넘기고, 비밀번호와 카드 번호는 Vault가 모델을 거치지 않고 직접 입력한다고 합니다. 메모리도 내가 보낸 메시지로만 배우고 에이전트가 읽은 페이지나 메일로는 배우지 않는다고 적혀 있습니다.</p><p>“실수할 수 있나요?”라는 질문에 “네”라고 답해둔 것도 좋았습니다. 안전 확인도 결국 모델의 판단이라서 어떤 모델을 쓰느냐가 중요하다고 하는데, 240번의 테스트 판단에서 GPT-6.1 Sol과 Claude Opus 5.5는 전부 맞혔고 Claude Haiku 5.5는 위험한 동작 8개를 통과시켰다고 숫자로 적어두었습니다. ( n8n 없이 따로 쓰는 앱이고, 사용 통계 전송이 새 사용자에게 기본으로 켜져 있다는 점도 README에 밝혀두었습니다. 지난주 chrome-devtools-mcp와 같은 경우네요. )</p><p>상태는 아직 research preview이고, 어제 하루에만 릴리스가 두 번 나왔습니다. 올해 9월에 만들어졌고 Apache 2.0 라이선스입니다.</p><h3 id="13-obsidianmd-obsidian-skills"><a href="#13-obsidianmd-obsidian-skills" class="headerlink" title="13. obsidianmd &#x2F; obsidian-skills"></a><a href="https://github.com/obsidianmd/obsidian-skills">13. obsidianmd &#x2F; obsidian-skills</a></h3><p>1,465개의 스타를 받았습니다. 마크다운 노트 앱 Obsidian이 직접 내놓은 에이전트 스킬 모음이고, 소개 문구는 “에이전트에게 Obsidian과 마크다운, Bases, JSON Canvas 같은 열린 형식을 쓰는 법을 가르친다”입니다. 올해 1월에 만들어져 전체 스타가 5만 5천 개를 넘는데, 이번 주에 처음 목록에 올라왔습니다.</p><p>스킬은 일곱 개입니다. 위키 링크와 콜아웃 같은 Obsidian식 마크다운을 쓰는 <code>obsidian-markdown</code>, 노트를 표처럼 모아 보는 Bases 파일을 다루는 <code>obsidian-bases</code>, 캔버스 파일을 다루는 <code>json-canvas</code>가 기본이고, Obsidian CLI와 데스크톱 앱 없이 볼트를 동기화하는 Obsidian Headless를 다루는 스킬, 웹 페이지에서 군더더기를 걷어내고 마크다운만 뽑아내는 <code>defuddle</code>, 템플릿에 JSON이나 CSV를 넣어 마크다운을 찍어내는 <code>knap</code>이 있습니다.</p><p>지난주 stitch-skills처럼 README 대부분이 에이전트별 설치 방법입니다. Claude, ChatGPT와 Codex, Cursor, Antigravity, Grok Bot, Hermes Agent, Kiro, Muse까지 따로 적혀 있는데, 그중 여러 곳에서는 공식 플러그인 디렉터리에 올라가 있다고 합니다. Muse는 Meta의 클라우드에서 돌아가서 <code>obsidian-cli</code> 스킬은 쓸 수 없다는 식의 주의 사항까지 챙겨둔 것이 꼼꼼하네요. MIT 라이선스입니다.</p><h3 id="남은-열세-개"><a href="#남은-열세-개" class="headerlink" title="남은 열세 개"></a>남은 열세 개</h3><p>지난주 순위와 나란히 놓아 보면 이렇습니다. plannotator가 1위, stitch-skills가 2위, modern-web-guidance-src가 3위로 그대로이고, 4위에 nod가 끼어들면서 open-code-review부터 sure까지가 한 칸씩 밀렸습니다. 13위에 obsidian-skills가 들어오면서 univer와 ffmpeg-skill은 두 칸씩 밀려 14위, 15위가 되었습니다. 끼어든 자리만큼 밀렸을 뿐 남은 13개끼리의 순서는 그대로입니다.</p><p>받은 스타 수는 그렇지 않습니다. 13개 중 12개가 지난주보다 적게 받았고, 늘어난 것은 <a href="https://github.com/kajisho5/ffmpeg-skill">ffmpeg-skill</a>( 2,993개에서 3,016개 ) 하나뿐입니다. 가장 크게 줄어든 것은 <a href="https://github.com/dream-num/univer">univer</a>로 3,278개에서 1,068개로 3분의 1이 되었고, <a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui</a>도 1.0 발표 직후의 1,753개에서 1,035개로 내려왔습니다. 1위인 <a href="https://github.com/backnotprop/plannotator">plannotator</a>는 1,370개로 이번 주 15개 중 아홉 번째에 불과합니다.</p><p>지난주에 “트렌딩의 순서는 주간 스타 수 그대로는 아닌 것 같다”고 적었는데, 이번 주에 그 생각이 더 굳어졌습니다. 순서는 지난주를 그대로 유지하는데 스타 수는 제각각 움직였으니까요. 어떤 기준으로 순서를 매기는지는 알 수 없지만, 적어도 한 주 동안 받은 스타 수만으로 정하는 것은 아닌 것 같습니다.</p><h3 id="숫자로-보면"><a href="#숫자로-보면" class="headerlink" title="숫자로 보면"></a>숫자로 보면</h3><p>이번 주에 받은 스타 수를 지난주와 함께 그려봤습니다. 회색 눈금이 지난주에 받은 스타 수입니다.</p><p><img src="/images/2026/12/github-trends-w1-stars.svg" alt="2026년 12월 1주 트렌딩 리파지토리별 주간 스타 수와 지난주 비교"></p><p>가장 많이 받은 것은 이번 주에도 <a href="https://github.com/mvanhorn/last30days-skill">last30days-skill</a>로 4,898개입니다. 지난주 5,369개보다 9% 줄었지만 두 번째인 ffmpeg-skill보다 여전히 1.6배 많습니다. 2018년의 1위였던 deno의 8,792개를 넘은 리파지토리는 이번 주에도 없습니다.</p><p>15개가 받은 스타를 모두 더하면 26,449개입니다. 지난주 13개의 합인 30,654개보다 적고, 지난주에도 있던 13개만 놓고 보면 22,919개로 4분의 1 정도가 빠졌습니다. 새로 들어온 두 개가 받은 3,530개로는 그 빈자리를 다 채우지 못했네요. 목록은 그대로인데 열기는 조금씩 식어가는 주였던 것 같습니다.</p><p>한 주 동안 거의 아무것도 바뀌지 않은 목록은 이 연재를 시작하고 처음입니다. 다음 주에는 이 열세 개 중 몇 개가 빠지고 무엇이 그 자리를 채우는지 보겠습니다.</p><p>끝.</p>]]>
+    </content>
+    <id>https://www.devpools.kr/2026/12/01/Github-Trends-2026%EB%85%84-12%EC%9B%94-1%EC%A3%BC-%EA%B9%83%ED%97%99-%ED%8A%B8%EB%A0%8C%EB%93%9C/</id>
+    <link href="https://www.devpools.kr/2026/12/01/Github-Trends-2026%EB%85%84-12%EC%9B%94-1%EC%A3%BC-%EA%B9%83%ED%97%99-%ED%8A%B8%EB%A0%8C%EB%93%9C/"/>
+    <published>2026-12-01T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="GitHub-Trends-12월-1주"><a href="#GitHub-Trends-12월-1주" class="headerlink" title="GitHub Trends (12월 1주)"></a>GitHub Trends (12월 1주)</h1><p>지난주에 “다음 주에도 이 다섯 개가 남아 있는지 보겠습니다”라고 적었는데, 다섯 개가 아니라 열세 개 전부가 남았습니다. 이번 주 목록은 15개이고, 그중 13개가 지난주 목록 그대로입니다. 새로 들어온 것은 <a href="https://github.com/n8n-io/nod">n8n-io&#x2F;nod</a>와 <a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd&#x2F;obsidian-skills</a> 두 개뿐입니다.</p>
+<p>더 신기한 것은 순서입니다. 새로 들어온 두 개를 빼고 보면 남은 13개의 순서가 지난주와 한 칸도 다르지 않습니다. 그래서 이번 주는 새로 온 두 개를 조금 자세히 보고, 나머지는 숫자가 어떻게 변했는지를 중심으로 정리해 보겠습니다.</p>]]>
+    </summary>
+    <title>[Github Trends] 2026년 12월 1주 깃헙 트렌드</title>
+    <updated>2026-12-02T20:21:40.109Z</updated>
+  </entry>
   <entry>
     <author>
       <name>devpools</name>
@@ -32,7 +53,7 @@
 <p>새로 올라온 여덟 개를 보면 이번 주는 에이전트에게 “손”을 달아주는 주에 가깝습니다. 브라우저를 들여다보게 하고, 영상을 자르게 하고, 스프레드시트를 고치게 하고, 디자인 도구를 다루게 하는 것들이 한 화면에 모여 있습니다. 숫자는 지난주보다 한결 차분해졌습니다.</p>]]>
     </summary>
     <title>[Github Trends] 2026년 11월 4주 깃헙 트렌드</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -54,7 +75,7 @@
 <p><img src="/images/2026/11/github-trends-w3-top4.png" alt="2026년 11월 3주 GitHub 주간 트렌딩 상위 4개 리파지토리"></p>]]>
     </summary>
     <title>[Github Trends] 2026년 11월 3주 깃헙 트렌드</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -77,7 +98,7 @@
 <p><img src="/images/2026/11/github-trends-w2-top4.png" alt="2026년 11월 2주 GitHub 주간 트렌딩 상위 4개 리파지토리"></p>]]>
     </summary>
     <title>[Github Trends] 2026년 11월 2주 깃헙 트렌드</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -94,7 +115,7 @@
       <![CDATA[<h2 id="주목할-만한-프로젝트-–-deno"><a href="#주목할-만한-프로젝트-–-deno" class="headerlink" title="주목할 만한 프로젝트 – deno"></a>주목할 만한 프로젝트 – deno</h2><p>2018년]]>
     </summary>
     <title>deno</title>
-    <updated>2026-11-27T01:55:02.062Z</updated>
+    <updated>2026-12-02T20:21:40.113Z</updated>
   </entry>
   <entry>
     <author>
@@ -111,7 +132,7 @@
       <![CDATA[<h1 id="GitHub-Trends-6월-2주"><a href="#GitHub-Trends-6월-2주" class="headerlink" title="GitHub Trends (6월 2주)"></a>GitHub Trends (6월 2주)</h1><]]>
     </summary>
     <title>[Github Trends]2018년 6월 깃헙 트렌드</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -129,7 +150,7 @@
       <![CDATA[<p>저희 서비스중에 외부연동으로 데이터를 벌크로 등록하는 서비스가 있는데요..<br>트랜젝션이 좀 복잡한 데이터가 분당 100개씩 2~3시간 정도 등록하면 OOM으로 서버가 죽는 현상이 있었습니다.<br>힙덤프 분석을 해보니 핀포인트쪽 문제로 확인]]>
     </summary>
     <title>[2018-06-19 핀포인트를 혼내주세요!]</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -146,7 +167,7 @@
       <![CDATA[<p>우리가 편하게 개발하고 있는 토대가 되는 여러가지 도구들, 혹은 기술들 중에 ‘이건 도대체 어떻게 만들었을까?’ 라는 의문을 가지게 될때가 종종 있다.<br>나중에 한번 알아봐야지 하고 그냥 지나칠 경우가 굉장히 많은데 세상은 나처럼 게으른 자를]]>
     </summary>
     <title>[2018-05-22]2018년 4~5월 깃헙 트렌드 - 당신만의 프로젝트를 스스로 만들어보기</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -164,7 +185,7 @@
       <![CDATA[<p>반응형 웹(Responsive Web) 개발은 이미 일상이 되어버린 2018년 봄에 이런 글을 쓰게될 줄은 몰랐는데, 최근에 몇가지 프로젝트를 진행을 하다가 대부분의 개발자들이 반응형 웹에 대한 개념은 있지만 어떻게 개발해야 하는지를 모른다는 사]]>
     </summary>
     <title>[2018-04-27]Responsive Web을 위해 개발자가 꼭 알아야 하는 기술들</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -183,7 +204,7 @@
     <published>2018-03-16T00:00:00.000Z</published>
     <summary>문제를 해결을 위한 최적의 답을 고민하는 개발자가 행복할 자격이 있다.</summary>
     <title>Happy Workers</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -201,7 +222,7 @@
     <published>2018-02-01T00:00:00.000Z</published>
     <summary>HR은 왜 기업의 혁신의 발목을 잡게 될까?</summary>
     <title>IT기업에서 HR은 왜 중요한가?</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -221,7 +242,7 @@
     <published>2018-01-09T00:00:20.000Z</published>
     <summary>IT회사는 어떤 방식으로 사회에 기여하는가?</summary>
     <title>기업의 CSR vs CSV</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -240,7 +261,7 @@
 <h3 id="올-한해-하고-싶은-포스팅"><a href="#올-한해-하고-싶은-포스팅" cla]]>
     </summary>
     <title>[2018-01-08] 2018년 1월 깃헙 트렌드 - Rust와 웹 어셈블리의 혁신적인 도발</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -257,7 +278,7 @@
       <![CDATA[<p>11월 한달간 깃헙에 올라온 프로젝트 중 많은 호응을 얻었던 프로젝트들을 정리해 보았다.<br>여전히 자바스크립트와 딥러닝 쪽 트렌드가 초 강세를 보이고 있다. awesome 시리즈 같은 curation 프로젝트도 여전히 최상위권에 존재하는 중.]]>
     </summary>
     <title>[2017-11-27] 11월 깃헙 트렌드</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -275,7 +296,7 @@
       <![CDATA[<h4 id="Gatling에-대하여…"><a href="#Gatling에-대하여…" class="headerlink" title="Gatling에 대하여…"></a>Gatling에 대하여…</h4><p>지금까지는 금수저로 살아서 성능테스트는 로드런너]]>
     </summary>
     <title>[2017-11-24 Gatling으로 쏜다]</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -293,7 +314,7 @@
       <![CDATA[<p>깃랩같은 좋은 툴은 언제나 파워풀하지만, 설치가 쉽지않다. 그래서 깃랩을 설정하기가 어려운 부분은 도커가 최근에는 대신하고 있다.<br>그런데, 도커로 설치를 하다보면 CI, CD 환경을 꾸미는 것은 어떻게 해야할지 감이 오지 않을 때가 많다.<]]>
     </summary>
     <title>[tip] -도커로 깃랩을 설치했을때 젠킨스 연결은 어떻게 할 것인가</title>
-    <updated>2026-11-27T01:55:02.063Z</updated>
+    <updated>2026-12-02T20:21:40.114Z</updated>
   </entry>
   <entry>
     <author>
@@ -311,7 +332,7 @@
       <![CDATA[<p><img src="http://keen.devpools.kr/images/puppeteer.jpg" alt="puppeteer"><br>프로젝트 링크 : <a href="https://github.com/GoogleChrome/puppeteer/]]>
     </summary>
     <title>[github]Node.js 기반 헤드리스 브라우저 컨트롤 API - puppeteer</title>
-    <updated>2026-11-27T01:55:02.063Z</updated>
+    <updated>2026-12-02T20:21:40.113Z</updated>
   </entry>
   <entry>
     <author>
@@ -329,7 +350,7 @@
       <![CDATA[<p>딥러닝, 인공지능 이야기를 하면 CNN, RNN 같은 알고리즘에 관한 글만 굉장히 많아서 조금 탑뷰에서 바라볼 수 있는 관점에서 전체 기술과 활용처를 분류하고 딥러닝 프레임워크에 대해서 알아 보았다. 딥러닝 프레임워크는 같이 프로젝트를 하고 있는]]>
     </summary>
     <title>딥러닝 무식하게 정리해 보기 01</title>
-    <updated>2026-11-27T01:55:02.058Z</updated>
+    <updated>2026-12-02T20:21:40.109Z</updated>
   </entry>
   <entry>
     <author>
@@ -348,7 +369,7 @@
 <h2 id="headless-browser"><a href="#h]]>
     </summary>
     <title>헤드리스 크롬과 selenium2의 조합을 사용해 보자 with node</title>
-    <updated>2026-11-27T01:55:02.064Z</updated>
+    <updated>2026-12-02T20:21:40.115Z</updated>
   </entry>
   <entry>
     <author>
@@ -366,26 +387,6 @@
       <![CDATA[<h3 id="챗봇-프로젝트를-진행하면서-알게-된-사실들"><a href="#챗봇-프로젝트를-진행하면서-알게-된-사실들" class="headerlink" title="챗봇 프로젝트를 진행하면서 알게 된 사실들"></a><a href="http://k]]>
     </summary>
     <title>챗봇 프로젝트를 진행하면서 알게 된 사실들</title>
-    <updated>2026-11-27T01:55:02.064Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>devpools</name>
-      <email>ehrudxo@gmail.com</email>
-    </author>
-    <category term="미분류" scheme="https://www.devpools.kr/categories/%EB%AF%B8%EB%B6%84%EB%A5%98/"/>
-    <category term="Excel" scheme="https://www.devpools.kr/tags/Excel/"/>
-    <category term="회귀분석" scheme="https://www.devpools.kr/tags/%ED%9A%8C%EA%B7%80%EB%B6%84%EC%84%9D/"/>
-    <content>
-      <![CDATA[<p>선형 회귀분석(Linear Regression)은 머신러닝을 공부할때 가장 첫번째 배우는 예측분석 모델입니다. 머신러닝 또는 딥러닝을 배우는 입장에서는 처음에 Python, Tensorflow, Keras, R, Matlab 등의 낯선 학습환경을 본인의 PC에 구성해서 하게 되지만 간단한 선형 회귀분석 정도는 마이크로소프트의 밥줄(….), Office의 Excel에서도 아주 손쉽게 구현하여 결과를 확인하고 분석을 진행할 수 있습니다.</p><h3 id="분석도구-활성화"><a href="#분석도구-활성화" class="headerlink" title="분석도구 활성화"></a>분석도구 활성화</h3><p>기본적으로 Excel내의 분석도구는 비활성화 되어 있습니다. 이 분석도구를 활성화 시키기 위해서는 Excel의 버전에 따라 다른 방법으로 분석모델을 활성화시켜줘야 합니다. 과거의 Office버전에서는 기본적으로 <code>파일메뉴 - 옵션 - (좌측)추가기능메뉴 - 분석도구 - 확인클릭</code>순으로 분석도구를 활성화할 수 있습니다. 하지만 저는 최신의 Mac용 Office를 사용하기 때문에 다른 경로로 분석도구를 활성화 시켜줘야 합니다. <code>(상단)도구 - 추가기능 - 분석기능 체크 - 확인</code> 이렇게 하면 <code>데이터</code>탭 우측 상단에 <code>데이터 분석</code>도구가 있음을 확인할 수 있습니다.</p><p><img src="http://alex.devpools.kr/img/2017/0417.01.addAnalysisTool.png" alt="01"></p><h3 id="데이터-분석"><a href="#데이터-분석" class="headerlink" title="데이터 분석"></a>데이터 분석</h3><p>분석도구를 설치했으니, 이제 선형 회귀분석을 위한 데이터를 로드를 합니다. 우리가 작업할 데이터는 중고차의 가격과 킬로수가 함께 나온 데이터로써, 주행거리(Odometer)와 중고차 가격(Price)간 상관관계를 구하고 이를 예측하기 위해 분석을 진행할 것입니다. 상단의 <code>데이터 - 데이터분석</code>으로 시작합니다. 팝업에 나오는 메뉴중에 <code>Regression(회귀분석)</code>을 선택합니다.</p><p><img src="http://alex.devpools.kr/img/2017/0417.02.DataAnalysis.png" alt="02"></p><p>독립변수 X값과 종속변수 Y값에 대해 해당 셀을 Block지정합니다. 그리고 라벨을 체크합니다.</p><p><img src="http://alex.devpools.kr/img/2017/0417.03.Regression.png" alt="03"></p><p>데이터의 분석결과가 별도의 시트로 추가가 되며, 우리가 분석한 주행거리별 중고차 가격에 대한 분석은 아래와 같습니다. 중요하게 체크해야할 항목에 녹색표시를 해두었습니다.</p><p><img src="http://alex.devpools.kr/img/2017/0417.04.summary.png" alt="04"></p><p><code>R Square(설명력)</code>의 값은 입력한 X값(주행거리)가 Y값(중고값)을 결정하는데 65%의 영향력을 끼친다는 것을 의미합니다. 또한 하단의 <code>Intercept(Y절편)</code> 와 Price항목은 선형 회귀분석 모델의 수식인 <code>Y = aX + b</code>를 완성하는데 쓰입니다. 이는 차트를 통해 확인을 하도록 합니다.</p><h3 id="차트-추가"><a href="#차트-추가" class="headerlink" title="차트 추가"></a>차트 추가</h3><p>차트를 추가하려면 차트버튼을 클릭하면 간단하게 차트를 추가할 수 있습니다.</p><p><img src="http://alex.devpools.kr/img/2017/0417.05.AddChart.png" alt="04"></p><p>차트의 데이터를 하나 클릭하여 우클릭을 하면 추세선을 추가할 수 있고, 추세선 서식 옵션의 <code>수식을 차트에 표시</code>를 체크함으로써 분석한 데이터의 선형 회귀분석 모델의 수식을 쉽게 구할 수 있습니다.</p><p><img src="http://alex.devpools.kr/img/2017/0417.06.ModifyChartOption.png" alt="04"></p><p>분석된 데이타를 통해 도출된 선형 회귀분석 모델의 공식은 “y &#x3D; -10.433x + 190655”로 쉽게 확인할 수 있습니다.</p>]]>
-    </content>
-    <id>https://www.devpools.kr/2017/05/16/%EC%97%91%EC%85%80%EC%9D%98-%EB%B6%84%EC%84%9D%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%84%A0%ED%98%95-%ED%9A%8C%EA%B7%80%EB%B6%84%EC%84%9D-%EC%8B%A4/</id>
-    <link href="https://www.devpools.kr/2017/05/16/%EC%97%91%EC%85%80%EC%9D%98-%EB%B6%84%EC%84%9D%EB%8F%84%EA%B5%AC%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%84%A0%ED%98%95-%ED%9A%8C%EA%B7%80%EB%B6%84%EC%84%9D-%EC%8B%A4/"/>
-    <published>2017-05-16T10:41:37.000Z</published>
-    <summary>
-      <![CDATA[<p>선형 회귀분석(Linear Regression)은 머신러닝을 공부할때 가장 첫번째 배우는 예측분석 모델입니다. 머신러닝 또는 딥러닝을 배우는 입장에서는 처음에 Python, Tensorflow, Keras, R, Matlab 등의 낯선 학습환경을]]>
-    </summary>
-    <title>엑셀의 분석도구를 이용한 간단한 선형 회귀분석 실습</title>
-    <updated>2026-11-27T01:55:02.064Z</updated>
+    <updated>2026-12-02T20:21:40.115Z</updated>
   </entry>
 </feed>
