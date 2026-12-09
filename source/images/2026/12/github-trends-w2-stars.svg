@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="723" viewBox="0 0 880 723" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif" role="img" aria-label="GitHub 주간 트렌딩: 이번 주에 받은 스타 수">
+<rect width="880" height="723" fill="#fcfcfb"/>
+<text x="24" y="38" font-size="18" font-weight="600" fill="#0b0b0b">GitHub 주간 트렌딩: 이번 주에 받은 스타 수</text>
+<text x="24" y="60" font-size="13" fill="#6b6a66">2026년 12월 2주 · 저장소 18개 · 점선은 2018년 6월 1위 deno의 주간 스타 수(8,792)</text>
+<line x1="290.0" y1="94" x2="290.0" y2="695" stroke="#e7e6e2" stroke-width="1"/>
+<text x="290.0" y="88" font-size="11" fill="#6b6a66" text-anchor="middle">0</text>
+<line x1="373.3" y1="94" x2="373.3" y2="695" stroke="#e7e6e2" stroke-width="1"/>
+<text x="373.3" y="88" font-size="11" fill="#6b6a66" text-anchor="middle">3,000</text>
+<line x1="456.7" y1="94" x2="456.7" y2="695" stroke="#e7e6e2" stroke-width="1"/>
+<text x="456.7" y="88" font-size="11" fill="#6b6a66" text-anchor="middle">6,000</text>
+<line x1="540.0" y1="94" x2="540.0" y2="695" stroke="#e7e6e2" stroke-width="1"/>
+<text x="540.0" y="88" font-size="11" fill="#6b6a66" text-anchor="middle">9,000</text>
+<line x1="623.3" y1="94" x2="623.3" y2="695" stroke="#e7e6e2" stroke-width="1"/>
+<text x="623.3" y="88" font-size="11" fill="#6b6a66" text-anchor="middle">12,000</text>
+<line x1="706.7" y1="94" x2="706.7" y2="695" stroke="#e7e6e2" stroke-width="1"/>
+<text x="706.7" y="88" font-size="11" fill="#6b6a66" text-anchor="middle">15,000</text>
+<line x1="790.0" y1="94" x2="790.0" y2="695" stroke="#e7e6e2" stroke-width="1"/>
+<text x="790.0" y="88" font-size="11" fill="#6b6a66" text-anchor="middle">18,000</text>
+<line x1="534.2" y1="94" x2="534.2" y2="695" stroke="#8a8984" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="280" y="120.5" font-size="13" fill="#0b0b0b" text-anchor="end">stablyai/orca</text>
+<path d="M290,107.0 H762.0 Q766.0,107.0 766.0,111.0 V121.0 Q766.0,125.0 762.0,125.0 H290 Z" fill="#2a78d6"/>
+<text x="774.0" y="120.5" font-size="12" fill="#0b0b0b">17,137</text>
+<text x="280" y="152.5" font-size="13" fill="#0b0b0b" text-anchor="end">Niko1221/Strata</text>
+<path d="M290,139.0 H509.2 Q513.2,139.0 513.2,143.0 V153.0 Q513.2,157.0 509.2,157.0 H290 Z" fill="#e8833a"/>
+<text x="542.2" y="152.5" font-size="12" fill="#0b0b0b">8,036</text>
+<text x="280" y="184.5" font-size="13" fill="#0b0b0b" text-anchor="end">VoltAgent/awesome-design-md</text>
+<path d="M290,171.0 H488.0 Q492.0,171.0 492.0,175.0 V185.0 Q492.0,189.0 488.0,189.0 H290 Z" fill="#2a78d6"/>
+<text x="542.2" y="184.5" font-size="12" fill="#0b0b0b">7,273</text>
+<text x="280" y="216.5" font-size="13" fill="#0b0b0b" text-anchor="end">thesysdev/openui</text>
+<path d="M290,203.0 H444.0 Q448.0,203.0 448.0,207.0 V217.0 Q448.0,221.0 444.0,221.0 H290 Z" fill="#2a78d6"/>
+<text x="456.0" y="216.5" font-size="12" fill="#0b0b0b">5,688</text>
+<text x="280" y="248.5" font-size="13" fill="#0b0b0b" text-anchor="end">tt-a1i/archify</text>
+<path d="M290,235.0 H405.0 Q409.0,235.0 409.0,239.0 V249.0 Q409.0,253.0 405.0,253.0 H290 Z" fill="#2a78d6"/>
+<text x="417.0" y="248.5" font-size="12" fill="#0b0b0b">4,283</text>
+<text x="280" y="280.5" font-size="13" fill="#0b0b0b" text-anchor="end">mvanhorn/last30days-skill</text>
+<path d="M290,267.0 H388.6 Q392.6,267.0 392.6,271.0 V281.0 Q392.6,285.0 388.6,285.0 H290 Z" fill="#2a78d6"/>
+<line x1="426.1" y1="264.0" x2="426.1" y2="288.0" stroke="#4a4945" stroke-width="2"/>
+<text x="434.1" y="280.5" font-size="12" fill="#0b0b0b">3,692 (지난주 4,898)</text>
+<text x="280" y="312.5" font-size="13" fill="#0b0b0b" text-anchor="end">magnitudedev/magnitude</text>
+<path d="M290,299.0 H374.1 Q378.1,299.0 378.1,303.0 V313.0 Q378.1,317.0 374.1,317.0 H290 Z" fill="#e8833a"/>
+<text x="386.1" y="312.5" font-size="12" fill="#0b0b0b">3,172</text>
+<text x="280" y="344.5" font-size="13" fill="#0b0b0b" text-anchor="end">kunkundi/crossdesk</text>
+<path d="M290,331.0 H355.8 Q359.8,331.0 359.8,335.0 V345.0 Q359.8,349.0 355.8,349.0 H290 Z" fill="#2a78d6"/>
+<text x="367.8" y="344.5" font-size="12" fill="#0b0b0b">2,514</text>
+<text x="280" y="376.5" font-size="13" fill="#0b0b0b" text-anchor="end">Infisical/infisical</text>
+<path d="M290,363.0 H352.9 Q356.9,363.0 356.9,367.0 V377.0 Q356.9,381.0 352.9,381.0 H290 Z" fill="#2a78d6"/>
+<text x="364.9" y="376.5" font-size="12" fill="#0b0b0b">2,408</text>
+<text x="280" y="408.5" font-size="13" fill="#0b0b0b" text-anchor="end">andrewyng/openworker</text>
+<path d="M290,395.0 H349.9 Q353.9,395.0 353.9,399.0 V409.0 Q353.9,413.0 349.9,413.0 H290 Z" fill="#2a78d6"/>
+<text x="361.9" y="408.5" font-size="12" fill="#0b0b0b">2,300</text>
+<text x="280" y="440.5" font-size="13" fill="#0b0b0b" text-anchor="end">jesdga95/basalt</text>
+<path d="M290,427.0 H338.2 Q342.2,427.0 342.2,431.0 V441.0 Q342.2,445.0 338.2,445.0 H290 Z" fill="#e8833a"/>
+<text x="350.2" y="440.5" font-size="12" fill="#0b0b0b">1,879</text>
+<text x="280" y="472.5" font-size="13" fill="#0b0b0b" text-anchor="end">cursor/plugins</text>
+<path d="M290,459.0 H335.5 Q339.5,459.0 339.5,463.0 V473.0 Q339.5,477.0 335.5,477.0 H290 Z" fill="#2a78d6"/>
+<text x="347.5" y="472.5" font-size="12" fill="#0b0b0b">1,782</text>
+<text x="280" y="504.5" font-size="13" fill="#0b0b0b" text-anchor="end">bitcoin/bitcoin</text>
+<path d="M290,491.0 H327.3 Q331.3,491.0 331.3,495.0 V505.0 Q331.3,509.0 327.3,509.0 H290 Z" fill="#2a78d6"/>
+<text x="339.3" y="504.5" font-size="12" fill="#0b0b0b">1,486</text>
+<text x="280" y="536.5" font-size="13" fill="#0b0b0b" text-anchor="end">ArnasDon/wacrm</text>
+<path d="M290,523.0 H315.2 Q319.2,523.0 319.2,527.0 V537.0 Q319.2,541.0 315.2,541.0 H290 Z" fill="#2a78d6"/>
+<text x="327.2" y="536.5" font-size="12" fill="#0b0b0b">1,051</text>
+<text x="280" y="568.5" font-size="13" fill="#0b0b0b" text-anchor="end">jundot/omlx</text>
+<path d="M290,555.0 H314.0 Q318.0,555.0 318.0,559.0 V569.0 Q318.0,573.0 314.0,573.0 H290 Z" fill="#e8833a"/>
+<text x="326.0" y="568.5" font-size="12" fill="#0b0b0b">1,007</text>
+<text x="280" y="600.5" font-size="13" fill="#0b0b0b" text-anchor="end">anthropics/formal-math</text>
+<path d="M290,587.0 H308.3 Q312.3,587.0 312.3,591.0 V601.0 Q312.3,605.0 308.3,605.0 H290 Z" fill="#2a78d6"/>
+<text x="320.3" y="600.5" font-size="12" fill="#0b0b0b">804</text>
+<text x="280" y="632.5" font-size="13" fill="#0b0b0b" text-anchor="end">Asymptote-Labs/agent-beacon</text>
+<path d="M290,619.0 H302.8 Q306.8,619.0 306.8,623.0 V633.0 Q306.8,637.0 302.8,637.0 H290 Z" fill="#2a78d6"/>
+<text x="314.8" y="632.5" font-size="12" fill="#0b0b0b">604</text>
+<text x="280" y="664.5" font-size="13" fill="#0b0b0b" text-anchor="end">figma/mcp-server-guide</text>
+<path d="M290,651.0 H293.1 Q297.1,651.0 297.1,655.0 V665.0 Q297.1,669.0 293.1,669.0 H290 Z" fill="#2a78d6"/>
+<text x="305.1" y="664.5" font-size="12" fill="#0b0b0b">256</text>
+<rect x="290" y="699" width="12" height="12" rx="2" fill="#e8833a"/><text x="308" y="709" font-size="12" fill="#6b6a66">로컬 추론 엔진</text>
+<rect x="420" y="699" width="12" height="12" rx="2" fill="#2a78d6"/><text x="438" y="709" font-size="12" fill="#6b6a66">그 밖의 저장소</text>
+<line x1="550" y1="697" x2="550" y2="711" stroke="#4a4945" stroke-width="2"/><text x="558" y="709" font-size="12" fill="#6b6a66">지난주 스타 수</text>
+</svg>
